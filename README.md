@@ -14,4 +14,5 @@ THE LATEST VERSION CAN BE FOUND UNDER RELEASES.
 
 **ВХОДА В АККАУНТ НЕТУ. ДАННЫЕ НЕ ПЕРЕДАЕТ ПРИЛОЖЕНИЕ**
 
-<img width="1915" height="966" alt="image" src="https://github.com/user-attachments/assets/a0492741-ffb8-450b-afd9-4ee148f73c99" />
+<img width="1236" height="881" alt="image" src="https://github.com/user-attachments/assets/c9e11a9e-a5e1-4f72-afa1-75da57c7101a" />
+
