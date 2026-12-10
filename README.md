@@ -51,6 +51,6 @@ Download `Cybershoke.exe` for Windows x64 and run it without installation. An in
 This is an independent project and is not an official CYBERSHOKE application. Steam sign-in is optional and does not sign you in to CYBERSHOKE.
 
 
-😭Это неофициальная программа. Проект никак не связан с CyberShoke, не поддерживается и не одобрен ими. Это любительская утилита, которая лишь показывает публично доступную информацию о серверах. Все права на CyberShoke, название и логотип принадлежат их владельцам.😭
+
 
 
