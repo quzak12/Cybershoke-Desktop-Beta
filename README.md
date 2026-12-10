@@ -46,3 +46,8 @@ Browse KZ, DM, DUELS and BHOP servers; search and filter the list; view availabl
 Download `Cybershoke.exe` for Windows x64 and run it without installation. An internet connection is required; Steam and CS2 are needed to join a server. Features may vary between releases. The application is in beta, and server information may change between refreshes.
 
 This is an independent project and is not an official CYBERSHOKE application. Steam sign-in is optional and does not sign you in to CYBERSHOKE.
+
+
+😭Это неофициальная программа. Проект никак не связан с CyberShoke, не поддерживается и не одобрен ими. Это любительская утилита, которая лишь показывает публично доступную информацию о серверах. Все права на CyberShoke, название и логотип принадлежат их владельцам.😭
+
+
