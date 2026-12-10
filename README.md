@@ -35,26 +35,13 @@
 
 <img width="1280" height="658" alt="image" src="https://github.com/user-attachments/assets/3513bb59-5ef6-41eb-8557-aa00dbde6686" />
 
-<img width="462" height="674" alt="image" src="https://github.com/user-attachments/assets/bc50bb6a-4642-4f33-8a9a-aac725ba4f19" />
-
-<img width="1280" height="440" alt="image" src="https://github.com/user-attachments/assets/f94943ec-6d73-434b-91cc-c990104d0a3e" />
-
-
-
-
-## Лицензия
-
-[GNU General Public License v2.0](LICENSE)
-
----
-
 ## English
 
 **Cybershoke Desktop Beta** is an unofficial portable Windows app for finding CYBERSHOKE servers in Counter-Strike 2.
 
 Browse KZ, DM, DUELS and BHOP servers; search and filter the list; view available map, player, region and approximate ping information; copy an address or connect through Steam. Optional Steam sign-in displays available public statistics for the linked CYBERSHOKE profile. You can use the server browser without signing in.
 
-[Download a release](https://github.com/quzak12/Cybershoke-Desktop-Beta/releases) · [Report an issue](https://github.com/quzak12/Cybershoke-Desktop-Beta/issues)
+[Download a release](https://github.com/quzak12/Cybershoke-Desktop-Beta/releases)
 
 Download `Cybershoke.exe` for Windows x64 and run it without installation. An internet connection is required; Steam and CS2 are needed to join a server. Features may vary between releases. The application is in beta, and server information may change between refreshes.
 
@@ -64,7 +51,7 @@ This is an independent project and is not an official CYBERSHOKE application. St
 
 Выбирайте режим и карту, смотрите количество игроков и подключайтесь к серверу без поиска через сайт.
 
-[Скачать в Releases](https://github.com/quzak12/CYBERSHOKE-KZ-PC/releases) · [Сообщить об ошибке](https://github.com/quzak12/CYBERSHOKE-KZ-PC/issues)
+[Скачать в Releases](https://github.com/quzak12/CYBERSHOKE-KZ-PC/releases) ·
 
 
 
@@ -74,7 +61,7 @@ This is an independent project and is not an official CYBERSHOKE application. St
 
 Browse KZ, DM, DUELS and BHOP servers; search and filter the list; view available map, player, region and approximate ping information; copy an address or connect through Steam. Optional Steam sign-in displays available public statistics for the linked CYBERSHOKE profile. You can use the server browser without signing in.
 
-[Download a release](https://github.com/quzak12/CYBERSHOKE-KZ-PC/releases) · [Report an issue](https://github.com/quzak12/CYBERSHOKE-KZ-PC/issues)
+[Download a release](https://github.com/quzak12/CYBERSHOKE-KZ-PC/releases) ·
 
 Download `Cybershoke.exe` for Windows x64 and run it without installation. An internet connection is required; Steam and CS2 are needed to join a server. Features may vary between releases. The application is in beta, and server information may change between refreshes.
 
