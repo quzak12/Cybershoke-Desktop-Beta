@@ -1,4 +1,64 @@
-# CYBERSHOKE-KZ-PC
+# Cybershoke Desktop Beta
+
+**Неофициальное портативное приложение для поиска серверов CYBERSHOKE в Counter-Strike 2.**
+
+Выбирайте режим и карту, смотрите количество игроков и подключайтесь к серверу без поиска через сайт.
+
+[Скачать в Releases](https://github.com/quzak12/CYBERSHOKE-KZ-PC/releases) · [Сообщить об ошибке](https://github.com/quzak12/CYBERSHOKE-KZ-PC/issues)
+
+## Возможности
+
+- **Режимы:** KZ, DM, DUELS и BHOP.
+- **Поиск серверов** по карте, номеру сервера или IP-адресу.
+- **Фильтры:** регионы и категории серверов; для KZ и BHOP — доступные категории и тиры.
+- **Информация о сервере:** текущая карта, игроки и максимальное количество мест, регион и примерный пинг, если данные доступны.
+- **Быстрое подключение:** копирование IP или запуск подключения через Steam.
+- **Профиль:** необязательный вход через Steam, аватар и доступная публичная статистика связанного профиля CYBERSHOKE. Можно пользоваться приложением без входа.
+- **Оформление:** выбор темы интерфейса.
+- **Обновление данных:** список серверов обновляется автоматически и по кнопке.
+
+## Скачать и запустить
+
+1. Откройте [Releases](https://github.com/quzak12/CYBERSHOKE-KZ-PC/releases) и скачайте `Cybershoke.exe` из нужного выпуска.
+2. Запустите файл на **Windows x64**. Это портативная версия — отдельная установка не требуется.
+3. Выберите режим, найдите сервер и нажмите **«Играть»** или **«Копировать IP»**.
+
+Для работы нужны интернет и доступ к CYBERSHOKE. Для подключения к серверу необходимы Steam и CS2. Содержимое и возможности отдельных выпусков могут отличаться — сверяйтесь с описанием выпуска.
+
+## Профиль и данные
+
+Вход через Steam необязателен. Приложение использует Steam для входа и получает доступную публичную информацию связанного профиля CYBERSHOKE; это **не вход в аккаунт CYBERSHOKE**. При использовании сетевых функций запросы отправляются соответствующим сервисам. Часть статистики может быть недоступна для конкретного профиля.
+
+Число игроков, карта и доступность серверов меняются. Пинг приблизительный и может отличаться от игрового. При проблемах проверьте интернет, VPN и брандмауэр, затем обновите список.
+
+## Бета-версия
+
+Приложение находится в разработке: возможны ошибки и изменения возможностей. Если что-то работает не так, [создайте issue](https://github.com/quzak12/CYBERSHOKE-KZ-PC/issues) и опишите проблему.
+
+[Ранее опубликованный отчёт VirusTotal](https://www.virustotal.com/gui/file/2d3cd3c4b98bc27154165a325109534030d1de8fc1d349cf72f7d4a60c0cfcda) относится только к проверенному файлу. Для другой сборки проверяйте её отдельно.
+
+## Контакты
+
+- Discord: **x1rait**
+- Telegram: **@x1rait**
+
+## Лицензия
+
+[GNU General Public License v2.0](LICENSE)
+
+---
+
+## English
+
+**Cybershoke Desktop Beta** is an unofficial portable Windows app for finding CYBERSHOKE servers in Counter-Strike 2.
+
+Browse KZ, DM, DUELS and BHOP servers; search and filter the list; view available map, player, region and approximate ping information; copy an address or connect through Steam. Optional Steam sign-in displays available public statistics for the linked CYBERSHOKE profile. You can use the server browser without signing in.
+
+[Download a release](https://github.com/quzak12/CYBERSHOKE-KZ-PC/releases) · [Report an issue](https://github.com/quzak12/CYBERSHOKE-KZ-PC/issues)
+
+Download `Cybershoke.exe` for Windows x64 and run it without installation. An internet connection is required; Steam and CS2 are needed to join a server. Features may vary between releases. The application is in beta, and server information may change between refreshes.
+
+This is an independent project and is not an official CYBERSHOKE application. Steam sign-in is optional and does not sign you in to CYBERSHOKE.# CYBERSHOKE-KZ-PC
 
 **RU VERSION**
 
