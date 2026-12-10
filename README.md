@@ -42,6 +42,15 @@
 - Discord: **x1rait**
 - Telegram: **@x1rait**
 
+<img width="1280" height="658" alt="image" src="https://github.com/user-attachments/assets/3513bb59-5ef6-41eb-8557-aa00dbde6686" />
+
+<img width="462" height="674" alt="image" src="https://github.com/user-attachments/assets/bc50bb6a-4642-4f33-8a9a-aac725ba4f19" />
+
+<img width="1280" height="440" alt="image" src="https://github.com/user-attachments/assets/f94943ec-6d73-434b-91cc-c990104d0a3e" />
+
+
+
+
 ## Лицензия
 
 [GNU General Public License v2.0](LICENSE)
