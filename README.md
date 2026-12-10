@@ -86,15 +86,6 @@ This is an independent project and is not an official CYBERSHOKE application. St
 САМАЯ СВЕЖАЯ ВЕРСИЯ НАХОДИТСЯ В RELEASES
 🛡️ **Проверка на вирусы:** [Отчет VirusTotal](https://www.virustotal.com/gui/file/2d3cd3c4b98bc27154165a325109534030d1de8fc1d349cf72f7d4a60c0cfcda)
 
-**ENGLISH VERSION**
-
-
-# CYBERSHOKE-KZ-PC
-I’ve created an application so you don’t have to open your browser to search for KZ servers. If you’re feeling lazy or the website won’t load for you, this program is a great solution. Plus, it doesn’t rely on system-level configurations in the same way a web-based version might.
-THE LATEST VERSION CAN BE FOUND UNDER RELEASES.
-🛡️ **Virus check:** [VirusTotal Report](https://www.virustotal.com/gui/file/2d3cd3c4b98bc27154165a325109534030d1de8fc1d349cf72f7d4a60c0cfcda)
-
-
 ## Контакты
 
 Discord: x1rait  
